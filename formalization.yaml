@@ -1,0 +1,364 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. Completeness and distinctness of the enumerated subgroup masks, coordinates, indices and full histograms.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.positive"
+      lean: Dicyclic.Types.positive
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.Iso.order_eq"
+      lean: Dicyclic.Types.Iso.order_eq
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_strict"
+      lean: Dicyclic.Types.order_strict
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.rep_tag"
+      lean: Dicyclic.Types.rep_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.order_tag"
+      lean: Dicyclic.Types.order_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_tag"
+      lean: Dicyclic.Types.index_tag
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.below_iff"
+      lean: Dicyclic.Types.below_iff
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.index_divides"
+      lean: Dicyclic.Types.index_divides
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.homogeneous"
+      lean: Dicyclic.Types.homogeneous
+      module: Solution
+      status: proved
+    - source: "CyclicLimits / Dicyclic.CyclicLimits.cons_surj"
+      lean: Dicyclic.CyclicLimits.cons_surj
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.sigma_cast"
+      lean: Dicyclic.MixedChecks.sigma_cast
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.S_eq"
+      lean: Dicyclic.MixedChecks.S_eq
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.meet_eq"
+      lean: Dicyclic.MixedChecks.meet_eq
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.cut_cast"
+      lean: Dicyclic.MixedChecks.cut_cast
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.second_cast"
+      lean: Dicyclic.MixedChecks.second_cast
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.S_left"
+      lean: Dicyclic.MixedChecks.S_left
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.S_swap"
+      lean: Dicyclic.MixedChecks.S_swap
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.meet_left"
+      lean: Dicyclic.MixedChecks.meet_left
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.meet_S"
+      lean: Dicyclic.MixedChecks.meet_S
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.first_cast"
+      lean: Dicyclic.MixedChecks.first_cast
+      module: Solution
+      status: proved
+    - source: "MixedChecksArithmetic / Dicyclic.MixedChecks.moment_cast"
+      lean: Dicyclic.MixedChecks.moment_cast
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.seek_sound"
+      lean: Dicyclic.MixedChecks.seek_sound
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.translate_bit"
+      lean: Dicyclic.MixedChecks.translate_bit
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.closed_bit"
+      lean: Dicyclic.MixedChecks.closed_bit
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.closed_zero"
+      lean: Dicyclic.MixedChecks.closed_zero
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.closed_add"
+      lean: Dicyclic.MixedChecks.closed_add
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.extended"
+      lean: Dicyclic.MixedChecks.extended
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.complete"
+      lean: Dicyclic.MixedChecks.complete
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.ascending"
+      lean: Dicyclic.MixedChecks.ascending
+      module: Solution
+      status: proved
+    - source: "MixedChecksClosure / Dicyclic.MixedChecks.contains_double"
+      lean: Dicyclic.MixedChecks.contains_double
+      module: Solution
+      status: proved
+    - source: "MixedChecksCoverage / Dicyclic.MixedChecks.covered_first"
+      lean: Dicyclic.MixedChecks.covered_first
+      module: Solution
+      status: proved
+    - source: "MixedChecksCoverage / Dicyclic.MixedChecks.covered_last"
+      lean: Dicyclic.MixedChecks.covered_last
+      module: Solution
+      status: proved
+    - source: "MixedChecksCoverage / Dicyclic.MixedChecks.coverage"
+      lean: Dicyclic.MixedChecks.coverage
+      module: Solution
+      status: proved
+    - source: "MixedChecksPairs / Dicyclic.MixedChecks.lists_valid"
+      lean: Dicyclic.MixedChecks.lists_valid
+      module: Solution
+      status: proved
+    - source: "MixedChecksPairs / Dicyclic.MixedChecks.tests"
+      lean: Dicyclic.MixedChecks.tests
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.plus_bound"
+      lean: Dicyclic.MixedChecks.plus_bound
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.decode_add"
+      lean: Dicyclic.MixedChecks.decode_add
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.decode_inj"
+      lean: Dicyclic.MixedChecks.decode_inj
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.decode_onto"
+      lean: Dicyclic.MixedChecks.decode_onto
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.decode_zero"
+      lean: Dicyclic.MixedChecks.decode_zero
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.doubled"
+      lean: Dicyclic.MixedChecks.doubled
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.double_value"
+      lean: Dicyclic.MixedChecks.double_value
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.exponent_four"
+      lean: Dicyclic.MixedChecks.exponent_four
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.represented_base"
+      lean: Dicyclic.MixedChecks.represented_base
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.bit_bound"
+      lean: Dicyclic.MixedChecks.bit_bound
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.represented_bit"
+      lean: Dicyclic.MixedChecks.represented_bit
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.represented_inj"
+      lean: Dicyclic.MixedChecks.represented_inj
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.pack_bit"
+      lean: Dicyclic.MixedChecks.pack_bit
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.pack_bound"
+      lean: Dicyclic.MixedChecks.pack_bound
+      module: Solution
+      status: proved
+    - source: "MixedChecksEncoding / Dicyclic.MixedChecks.represented_onto"
+      lean: Dicyclic.MixedChecks.represented_onto
+      module: Solution
+      status: proved
+    - source: "MixedChecksMoments / Dicyclic.MixedChecks.moments_left"
+      lean: Dicyclic.MixedChecks.moments_left
+      module: Solution
+      status: proved
+    - source: "MixedChecksMoments / Dicyclic.MixedChecks.moments_right"
+      lean: Dicyclic.MixedChecks.moments_right
+      module: Solution
+      status: proved
+    - source: "MixedChecksMoments / Dicyclic.MixedChecks.bins_all"
+      lean: Dicyclic.MixedChecks.bins_all
+      module: Solution
+      status: proved
+    - source: "MixedChecksTypes / Dicyclic.MixedChecks.types_left"
+      lean: Dicyclic.MixedChecks.types_left
+      module: Solution
+      status: proved
+    - source: "MixedChecksTypes / Dicyclic.MixedChecks.types_right"
+      lean: Dicyclic.MixedChecks.types_right
+      module: Solution
+      status: proved
+    - source: "MixedChecksTypes / Dicyclic.MixedChecks.degrees_all"
+      lean: Dicyclic.MixedChecks.degrees_all
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.checked"
+      lean: Dicyclic.MixedChecks.checked
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.rational_test"
+      lean: Dicyclic.MixedChecks.rational_test
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.mixed_sample"
+      lean: Dicyclic.MixedChecks.mixed_sample
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.mixed_checks"
+      lean: Dicyclic.MixedChecks.mixed_checks
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.direct_checks"
+      lean: Dicyclic.MixedChecks.direct_checks
+      module: Solution
+      status: proved
+    - source: "MixedChecks / Dicyclic.MixedChecks.elementary_checks"
+      lean: Dicyclic.MixedChecks.elementary_checks
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.fin_sum"
+      lean: Dicyclic.MixedChecks.fin_sum
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.represented_count"
+      lean: Dicyclic.MixedChecks.represented_count
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.represented_index"
+      lean: Dicyclic.MixedChecks.represented_index
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.shift_bound"
+      lean: Dicyclic.MixedChecks.shift_bound
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.sum_bit"
+      lean: Dicyclic.MixedChecks.sum_bit
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.sigma_fin"
+      lean: Dicyclic.MixedChecks.sigma_fin
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.represented_defect"
+      lean: Dicyclic.MixedChecks.represented_defect
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.direct_grid"
+      lean: Dicyclic.MixedChecks.direct_grid
+      module: Solution
+      status: proved
+    - source: "MixedChecksDirect / Dicyclic.MixedChecks.complete_histogram"
+      lean: Dicyclic.MixedChecks.complete_histogram
+      module: Solution
+      status: proved
